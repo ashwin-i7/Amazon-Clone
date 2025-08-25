@@ -1,0 +1,95 @@
+h1{
+    text-decoration: blue underline;
+}
+#two{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+    line-height: 50px;
+    text-transform: capitalize;
+    text-align: start;
+}
+#hello{
+    height: 200px;
+    width: 200px;
+    font-size: 50px;
+    border-width: 2px;
+    border-style:solid;
+    border-color: brown;
+    text-align: center;
+    border-radius: 50%;
+    padding: 2px 2px 4px 15px;
+    margin: 10px 10px 10px 10px;
+
+
+}
+/* #b2{
+       display: none;
+    visibility: hidden;
+    background-color: blueviolet;
+}  */
+/* #box1{
+    background-color: pink;
+    width: 100px;
+    height: 100px;
+     margin: 25px;
+    padding: 25px;
+    display: inline-block;
+    background-color: rgba(255,0,0,0.5) ;   
+} */
+/* #box2{
+     margin-left: 10%;
+    height: 50px;
+    width: 30%;
+    background-color: yellow;
+} */
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    display: inline-block;
+    border: 2px,solid,black;
+}
+#box1{
+     
+    background-image: url(cat\ photo\ css.jpg);
+    background-size: cover;
+}
+#container{
+    height: 200px;
+    width: 800px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    justify-content: space-around;
+}
+
+
+.navbar{
+    background-color: plum;
+    display: flex;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+    color: black;
+    /* background-color: rgb(128, 210, 210); */
+}
+li{
+    list-style-type:none;
+    background-color: aquamarine;
+}
+.outer{
+    height: 300px;
+    width: 300px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: salmon;
+
+}
